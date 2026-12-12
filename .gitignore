@@ -1,0 +1,34 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime artifacts
+logs/
+results/
+submissions/
+.repo_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+uv.lock
+
+# Local construction scratch
+amq_wrap/workspace/
+.pytest_cache/
+
+# Packaged deliverables
+dist/
+
+# Dataset distributed separately
+/data/*
+!/data/README.md
